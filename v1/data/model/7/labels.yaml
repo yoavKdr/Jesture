@@ -1,0 +1,16 @@
+p: Point
+P: 2FingerPoint
+
+o: OpenHand
+c: CloseHand
+
+t: ThumbsUp
+T: ThumbsDown
+
+h: Horizontal
+v: Vertical
+
+F: F### You
+O: OK
+R: RockAndRoll
+N: NoWorries
