@@ -1,0 +1,1 @@
+pyinstaller --onefile --noconsole --collect-all mediapipe main.py
